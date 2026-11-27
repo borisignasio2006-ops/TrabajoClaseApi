@@ -1,0 +1,4 @@
+- `[/]` Setup & Configuration (dependencies & internet permission)
+- `[ ]` Data Layer (Resultado, DTOs, ApiService, RetrofitClient, Repository)
+- `[ ]` ViewModel & UI Layer (ViewModel, UI Screen, MainActivity integration)
+- `[ ]` Build & Verification (assembleDebug)
